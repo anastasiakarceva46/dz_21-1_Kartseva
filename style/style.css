@@ -1,4 +1,4 @@
-/* Загальні стилі */
+
 body {
     margin: 0;
     padding: 0;
@@ -7,7 +7,6 @@ body {
     color: #333;
 }
 
-/* Шапка */
 header {
     background: #ffe6df;
     padding: 20px 0;
@@ -21,7 +20,6 @@ header {
     color: #5a3d34;
 }
 
-/* Меню */
 nav a {
     text-decoration: none;
     color: #5a3d34;
@@ -34,7 +32,6 @@ nav a:hover {
     background-color: #f7c6b8;
 }
 
-/* Основний контент */
 main {
     max-width: 900px;
     margin: 30px auto;
@@ -44,7 +41,6 @@ main {
     box-shadow: 0 0 10px rgba(0,0,0,0.08);
 }
 
-/* Заголовки секцій */
 .section-title {
     color: #5a3d34;
     border-left: 5px solid #f7c6b8;
@@ -52,7 +48,6 @@ main {
     margin-top: 30px;
 }
 
-/* Фото */
 .profile-photo,
 .gallery-img {
     width: 230px;
@@ -61,7 +56,6 @@ main {
     box-shadow: 0 4px 6px rgba(0,0,0,0.1);
 }
 
-/* Фігури */
 .photo-block {
     margin-bottom: 25px;
     text-align: center;
@@ -74,12 +68,10 @@ main {
     margin-bottom: 10px;
 }
 
-/* Списки */
 #contact-list li {
     margin-bottom: 8px;
 }
 
-/* Футер */
 footer {
     text-align: center;
     padding: 15px 0;
